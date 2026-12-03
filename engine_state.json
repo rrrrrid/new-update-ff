@@ -1,0 +1,11 @@
+{
+  "teamMode": true,
+  "forcedMode": "CLASSIC_SQUAD",
+  "regionRotation": false,
+  "activeRegion": "BD",
+  "autoPlayLoop": false,
+  "safeAntiBanMode": true,
+  "dailyMatchLimit": 48,
+  "dailyStats": {},
+  "runningUids": []
+}

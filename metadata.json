@@ -1,0 +1,7 @@
+{
+  "name": "Ffcahkbot Battle Royale Control Center",
+  "description": "Battle Royale bot toolkit dashboard, collision recovery movement profile inspector, account generator, and protocol buffer management center.",
+  "request_capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
